@@ -1,0 +1,51 @@
+# Python & Virtual Environments
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node & Frontend Build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Runtime User Media, Databases, Clips & Exports
+data/imports/*
+data/projects/*
+data/clips/*
+data/exports/*
+data/thumbnails/*
+data/temp/*
+!data/imports/.gitkeep
+!data/projects/.gitkeep
+!data/clips/.gitkeep
+!data/exports/.gitkeep
+!data/thumbnails/.gitkeep
+!data/temp/.gitkeep
+
+# Never commit video files or SQLite DBs anywhere
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.db
+*.db-wal
+*.db-shm
+
+# Custom local YOLO weights (optional large binaries)
+models/hud_templates/*.pt
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.log

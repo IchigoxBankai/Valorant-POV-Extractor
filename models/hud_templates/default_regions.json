@@ -1,0 +1,103 @@
+{
+  "version": "1.2",
+  "description": "Resolution-independent normalized [x1, y1, x2, y2] HUD regions calibrated for Valorant Mobile (landscape 16:9 / 20:9).",
+  "regions": {
+    "minimap": {
+      "box": [0.04, 0.03, 0.20, 0.27],
+      "purpose": "Top-left tactical minimap & radar"
+    },
+    "top_score_timer": {
+      "box": [0.35, 0.005, 0.65, 0.075],
+      "purpose": "Round timer, alive team portraits, and score"
+    },
+    "killfeed": {
+      "box": [0.72, 0.05, 0.99, 0.28],
+      "purpose": "Top-right fallback killfeed entries"
+    },
+    "killfeed_mobile": {
+      "box": [0.015, 0.31, 0.21, 0.50],
+      "purpose": "Valorant Mobile mid-left killfeed below minimap"
+    },
+    "kill_emblem": {
+      "box": [0.455, 0.69, 0.545, 0.835],
+      "purpose": "Bottom-center circular kill confirmation emblem (crossed blades/skull)"
+    },
+    "kill_streak_banner": {
+      "box": [0.74, 0.035, 0.91, 0.115],
+      "purpose": "Top-right kill streak / first-blood gold banner"
+    },
+    "bottom_center_hud": {
+      "box": [0.35, 0.85, 0.65, 0.99],
+      "purpose": "Active POV health, armor, weapon silhouette, and ammo"
+    },
+    "bottom_right_weapon": {
+      "box": [0.66, 0.36, 0.96, 0.89],
+      "purpose": "Right-side mobile fire, jump, crouch, and ability touch controls"
+    },
+    "bottom_left_controls": {
+      "box": [0.12, 0.50, 0.34, 0.88],
+      "purpose": "Mobile virtual joystick movement pad"
+    },
+    "top_left_action_btn": {
+      "box": [0.004, 0.03, 0.075, 0.17],
+      "purpose": "Left-hand fire/melee touch icon (present only in active POV)"
+    },
+    "upper_left_crouch": {
+      "box": [0.20, 0.10, 0.33, 0.29],
+      "purpose": "Upper-left crouch/walk touch icon (present only in active POV)"
+    },
+    "spectator_banner": {
+      "box": [0.05, 0.67, 0.24, 0.76],
+      "purpose": "Spectating teammate teal nameplate bar (bottom-left)"
+    },
+    "spectator_card": {
+      "box": [0.05, 0.59, 0.24, 0.82],
+      "purpose": "Full spectator teammate portrait, switch arrows, and ability bar"
+    },
+    "spectator_pills": {
+      "box": [0.74, 0.89, 0.94, 0.945],
+      "purpose": "Bottom-right spectator Replay/Skill buttons (above version watermark)"
+    },
+    "spectator_top_banner": {
+      "box": [0.28, 0.70, 0.72, 0.90],
+      "purpose": "Fallback center-bottom spectator banner"
+    },
+    "buy_cart_bar": {
+      "box": [0.43, 0.70, 0.57, 0.80],
+      "purpose": "Buy phase centered shopping cart button"
+    },
+    "round_transition_center": {
+      "box": [0.36, 0.07, 0.64, 0.33],
+      "purpose": "Buy phase label, objective banner, round won/lost banner"
+    },
+    "first_person_weapon_zone": {
+      "box": [0.42, 0.42, 0.92, 0.95],
+      "purpose": "First-person weapon/hands area"
+    }
+  },
+  "agent_accent_colors_hsv": {
+    "Waylay": {"hue_range": [65, 95], "label": "Prismatic Mint/Cyan"},
+    "Jett": {"hue_range": [92, 112], "label": "Cyan/Ice"},
+    "Reyna": {"hue_range": [135, 160], "label": "Violet/Magenta"},
+    "Raze": {"hue_range": [10, 25], "label": "Orange"},
+    "Phoenix": {"hue_range": [8, 22], "label": "Flame Orange"},
+    "Sage": {"hue_range": [75, 95], "label": "Jade/Teal"},
+    "Sova": {"hue_range": [98, 118], "label": "Electric Blue"},
+    "Omen": {"hue_range": [115, 140], "label": "Indigo/Purple"},
+    "Viper": {"hue_range": [45, 72], "label": "Toxic Green"},
+    "Cypher": {"hue_range": [95, 115], "label": "Steel Blue"},
+    "Brimstone": {"hue_range": [8, 22], "label": "Amber/Orange"},
+    "Killjoy": {"hue_range": [22, 36], "label": "Nano Yellow"},
+    "Breach": {"hue_range": [12, 26], "label": "Rust Orange"},
+    "Skye": {"hue_range": [45, 70], "label": "Emerald Green"},
+    "Yoru": {"hue_range": [108, 128], "label": "Cobalt Blue"},
+    "Astra": {"hue_range": [130, 155], "label": "Cosmic Purple"},
+    "KAY/O": {"hue_range": [98, 118], "label": "Arc Blue"},
+    "Chamber": {"hue_range": [20, 34], "label": "Gold"},
+    "Neon": {"hue_range": [95, 115], "label": "Electric Cyan"},
+    "Fade": {"hue_range": [125, 150], "label": "Nightmare Indigo"},
+    "Gekko": {"hue_range": [40, 65], "label": "Lime Green"},
+    "Clove": {"hue_range": [145, 170], "label": "Rose Pink"},
+    "Iso": {"hue_range": [125, 148], "label": "Violet"}
+  }
+}
